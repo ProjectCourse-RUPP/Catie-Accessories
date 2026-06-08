@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="./dist/output.css">
 </head>
 
-<body class="scroll-smooth bg-purple-50 text-gray-800">
+<body class="scroll-smooth bg-purple-50 text-gray-800 min-h-screen">
   <nav class="sticky top-0 bg-white shadow z-50">
     <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
       <a href="#home" onclick="goBackHome(); toggleMenu(true);" class="flex items-center gap-2 font-bold text-xl text-pink-600">
@@ -105,13 +105,18 @@
           <textarea class="w-full border p-2 mt-2 rounded h-32" placeholder="Message"></textarea>
           <button onclick="triggerAction('Thank you for message!! We will reply back in work time as soon as possible.')" class="mt-4 bg-pink-500 text-white px-6 py-2 rounded hover:bg-pink-600 transition">Send Message</button>
         </div>
-        <div class="bg-white shadow p-6 rounded-xl flex flex-col justify-center text-center">
-          <p class="font-semibold text-pink-600"> Location</p>
-          <p class="text-gray-600 mb-4">Ou Bek K'am, Sen Sok , Phnom Penh, Cambodia</p>
+        <div class="bg-white shadow-md p-6 rounded-xl flex flex-col justify-center text-center max-w-sm mx-auto">
+          <p class="font-semibold text-pink-600">Location</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Ou+Bek+K'am,+Sen+Sok,+Phnom+Penh,+Cambodia" 
+              target="_blank" rel="noopener noreferrer" class="text-gray-600 mb-4 hover:text-pink-500 transition-colors duration-200">
+              Ou Bek K'am, Sen Sok, Phnom Penh, Cambodia</a>
           <p class="font-semibold text-pink-600">Phone</p>
-          <p class="text-gray-600 mb-4">+855 15 479 408</p>
+            <a  href="tel:+85515479408" class="text-gray-600 mb-4 hover:text-pink-500 transition-colors duration-200">
+            +855 15 479 408</a>
           <p class="font-semibold text-pink-600">Email</p>
-          <p class="text-gray-600">catie_accessories@gmail.com</p>
+          <a href="mailto:catie_accessories@gmail.com" class="text-gray-600 hover:text-pink-500 transition-colors duration-200">
+            catie_accessories@gmail.com
+          </a>
         </div>
       </div>
     </section>
@@ -175,8 +180,19 @@
       </div>
     </div>
   </div>
+      <footer class=" bg-zinc-900 py-4 text-zinc-100 border-t border-zinc-800">
+  <div class="mx-auto max-w-7xl px-4 flex flex-col items-center justify-between gap-3 md:flex-row md:gap-0">
+    <div class="text-sm">
+      <span>Created by:</span> Sen Nary · ITE A4 <i class="bi bi-code-slash text-emerald-400"></i> Project Course(WCT Lecture: Mr. Chhim Bunchhun)
+    </div>
+    <div>
+      <a href="#home" class="text-zinc-100 transition-colors hover:text-white flex items-center gap-1">
+        <i class="bi bi-arrow-up-circle"></i> Back to top
+      </a>
+    </div>
+  </div>
+</footer>
   <script src="products.js"></script>
- 
-    
+
 </body>
 </html>
