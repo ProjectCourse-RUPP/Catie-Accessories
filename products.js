@@ -86,7 +86,7 @@ const catalog = [
           <div onclick="showProduct('${item.title}', '${item.img}', '${item.price}', '${item.cat}')" class="group flex flex-col overflow-hidden rounded-xl bg-white border border-gray-100 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg cursor-pointer">
             <div class="aspect-square w-full overflow-hidden bg-gray-50 relative">
               ${badgeSpan}
-              <img src="${item.img}" alt="${item.title}" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.src='https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=500'"/>
+              <img src="${item.img}" alt="${item.title}" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.src=''"/>
             </div>
             <div class="flex flex-grow flex-col p-5">
               <div class="mb-2 flex flex-col justify-between">
